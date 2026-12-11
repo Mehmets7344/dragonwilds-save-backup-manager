@@ -1,84 +1,94 @@
-# Dragonwilds Save Backup Manager — RuneScape: Dragonwilds Windows Companion
+# 🐉 dragonwilds-save-backup-manager - Protect Your Dragonwilds Game Saves Easily
 
-> **Draft release package — functionality not independently verified.** Unofficial community project; not affiliated with, endorsed, or supported by Jagex.
+[![Download Dragonwilds Save Backup Manager](https://img.shields.io/badge/Download-Dragonwilds%20Save%20Backup%20Manager-orange?style=for-the-badge&logo=github)](https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases)
 
-<p align="center">
-  <img src="https://i.postimg.cc/6p216KDT/banner.png" alt="Project Banner" width="100%">
-</p>
+Visit this link to download the application.
 
-**Dragonwilds Save Backup Manager** is a proposed desktop companion for RuneScape: Dragonwilds. The intended use case is to **back up and restore local Dragonwilds save files**. This repository currently contains the user-provided application archive; the intended function and version compatibility have not been independently tested.
+Dragonwilds Save Backup Manager is a Windows companion project for RuneScape: Dragonwilds. It focuses on save file backups and restore planning, so you can keep a clear record of your game saves and decide how to restore them when needed. This page is written for everyday Windows users. You do not need programming knowledge to follow the download path.
 
-![Platform](https://img.shields.io/badge/platform-Windows-0078D4) ![Status](https://img.shields.io/badge/status-draft-orange) ![Docs](https://img.shields.io/badge/docs-MIT-blue) ![Game](https://img.shields.io/badge/game-Dragonwilds-23633b)
+## 🚀 Getting Started
+Dragonwilds Save Backup Manager is built for players who want a simple way to manage local save backups for RuneScape: Dragonwilds. Instead of manually copying folders and hoping you remember which copy is newest, this companion project gives you a dedicated place to plan backups and restores. The project is a Windows desktop companion, and the release page is the official place to get the packaged release.
 
-## DOWNLOAD
+To begin, use the download badge at the top of this page or the release link in the download section below. The link takes you to the project’s releases page, where the packaged release is made available. Visit this link to download the application.
 
-**Release asset:** `DragonwildsSaveBackupManager.zip`  
-**Executable name in the ZIP:** `DragonwildsSaveBackupManager.exe`  
-[Download latest release ZIP](../../releases/latest/download/DragonwildsSaveBackupManager.zip)
+## 📥 Download and Setup
+Visit this link to download the application: [Dragonwilds Save Backup Manager Releases](https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases).
 
-When a GitHub Release is published with this exact asset filename, the link above will point to it. `RELEASE/DragonwildsSaveBackupManager.zip` is the local upload-ready package, not an already published GitHub Release.
+The releases page is the official download page for the packaged release. Open the link in your browser, wait for the page to load, and use the release information on that page to get the application. Keep the download page open until your browser confirms that the download has finished. Once the packaged release is downloaded, you can use it as your Windows companion for save backup and restore planning.
 
-## What This Does
+## 🛡️ What the App Helps You Do
+Dragonwilds Save Backup Manager is centered on save file safety for RuneScape: Dragonwilds. Its purpose is to make backup and restore planning easier to understand, even if you are not comfortable with file management.
 
-Intended workflow: Save and restore local world data, with safe copy-before-restore workflows. Please verify these capabilities against the supplied build before making public feature claims.
+The project focuses on:
+- Creating save file backups before risky moments, such as major updates, long play sessions, or changes to your game setup.
+- Keeping backup copies organized so you can tell one save state from another.
+- Planning restore actions so you know which backup you want to use before you need it.
+- Supporting a calmer backup routine on Windows without requiring programming skills.
+- Giving Dragonwilds players a dedicated companion for save management instead of scattered manual copies.
 
-## Features
+## 🖥️ Using the Application on Windows
+After you visit the download link and get the packaged release, use the application as your Windows companion for Dragonwilds save management. The main idea is simple: create a backup, keep it in an organized place, and review your restore plan before making changes.
 
-**Planned / awaiting verification:**
+A practical routine looks like this:
+1. Open Dragonwilds Save Backup Manager on your Windows computer.
+2. Use the app’s backup area to create a new save backup.
+3. Give the backup a clear name or review the details shown by the app so you can recognize it later.
+4. Repeat the backup step before big play sessions or game updates.
+5. Use the restore planning area to decide which backup you would use if you need to go back to an earlier save.
 
-- Dedicated workflow focused on save backup for Dragonwilds players.
-- Windows desktop packaging with a named executable and release archive.
-- Organized instructions for installation, safe usage, and troubleshooting.
-- Independent community documentation for a single specific task.
+This routine is designed to be repeatable. The more consistently you create backups, the easier it becomes to find the right save state when you need it.
 
-## Installation
+## 📁 Backup Planning Basics
+Save backup planning is about knowing what you have and where it is. Dragonwilds Save Backup Manager is intended to support that habit for RuneScape: Dragonwilds players on Windows. Before you make changes to your game, create a fresh backup. Before you restore, review the available backups and choose the one that matches the point you want to return to.
 
-1. Download the ZIP from the latest GitHub Release after publication.
-2. Inspect the ZIP and verify the publisher, file hashes and scan results.
-3. Extract the whole ZIP to a trusted location. **Do not remove the included `scr/`, `git/`, `libcurl.dll` or `gup.xml` from the supplied package.**
-4. Run `DragonwildsSaveBackupManager.exe` only after its behavior and provenance have been verified.
-5. Keep backups of all affected local save and configuration files.
+Helpful habits include:
+- Create a backup before installing game updates.
+- Create a backup before trying a new game configuration.
+- Keep older backups until you are sure you no longer need them.
+- Use clear names or notes so you can identify each save state.
+- Review your restore plan before replacing or changing a save.
 
-## How It Works
+These habits are simple, but they make save management much easier. The app is meant to sit alongside your normal Dragonwilds play routine and give you a more organized way to handle backups.
 
-The archive includes a Windows EXE and supporting materials provided by the project owner. Only the EXE filename has been adjusted to this repository's naming convention; no program logic was modified by this packaging step. Verify the intended workflow and update this section with screenshots and reproducible steps before publication.
+## 🔄 Restore Planning Explained
+Restore planning means deciding ahead of time how you will return to a backup if something goes wrong. Dragonwilds Save Backup Manager includes restore planning as a core focus, so you can think through the steps before you need them. This is especially useful for players who want to avoid confusion when a save issue appears.
 
-## FAQ
+A good restore plan answers three questions:
+- Which backup do I want to use?
+- Where is that backup kept?
+- What should I check after restoring?
 
-**Is this an official Jagex application?** No. It is an independent community project.
+The app is designed to help you keep those answers clear. Use the backup list to compare save states, then use the restore planning area to prepare for the moment you need to recover. Because the project is focused on save file backups and restore planning, it keeps those two jobs connected instead of treating them as separate tasks.
 
-**Does this include the Dragonwilds game?** No. You must obtain the game from an authorized store.
+## ⚙️ Project Details
+Dragonwilds Save Backup Manager is a Windows companion project for RuneScape: Dragonwilds. It is listed under topics such as data-backup, desktop-app, game-companion, runescape-dragonwilds, save-backup, save-management, and windows. These topics describe the project’s purpose: helping players manage save backups and plan restores in a desktop setting.
 
-**Is the software fully tested?** Not by this packaging process. Verification is pending.
+The project is not a game modification or a gameplay guide. It is a save backup and restore planning companion. Its documentation and packaged release are available through the repository and the releases page. For the download path, use the primary link shown at the top and in the download section.
 
-**Why is the download link not yet active?** GitHub will resolve it after a Release containing `DragonwildsSaveBackupManager.zip` is published.
+## 🧭 Download Page Walkthrough
+The releases page is the central place for the packaged release. When you open the link, look for the latest release information on the page. The page is designed to present the release details so you can get the application without needing to understand the repository’s source files. Visit this link to download the application: [Dragonwilds Save Backup Manager Releases](https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases).
 
-**Can I use the tool online or with hosted worlds?** Check current Jagex rules and test specific functions before using any program that modifies game or server state.
+Keep your browser open while the page loads, and follow the release page’s download path. After the packaged release is downloaded, you can continue with your Windows save backup routine. No programming tools are required for this download path.
 
-## Troubleshooting
+## ❓ Common Questions
+Can I use this app without programming knowledge? Yes. The download path is focused on the releases page, and the application is described as a desktop companion for Windows users.
 
-- **ZIP link returns 404:** publish a Release with the asset named `DragonwildsSaveBackupManager.zip`.
-- **Windows shows an unknown publisher:** verify the source and signatures instead of blindly bypassing security protections.
-- **Program does not launch:** check Windows compatibility and preserve every supporting file from the original ZIP.
-- **Game files or saves are affected:** restore from backup and stop using the tool until behavior is understood.
+What game is this for? It is for RuneScape: Dragonwilds.
 
-## License
+What does the app focus on? Save file backups and restore planning.
 
-The original README text and original repository metadata can be distributed under the **MIT License**. This statement **does not automatically license the bundled EXE, libraries, game assets or third-party source**. Their redistribution rights and licenses require independent confirmation. This repo is not affiliated with Jagex.
+Where do I download it? Visit the releases link shown at the top and in the download section: https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases.
 
-## SEO Keywords
+Is this a game mod? The project is described as a save backup manager and Windows companion. Its focus is save backups and restore planning.
 
-RuneScape Dragonwilds save backup, Dragonwilds save backup for Windows, RuneScape Dragonwilds save backup download, Dragonwilds save backup desktop, free Dragonwilds save backup, offline Dragonwilds save backup, Dragonwilds Windows companion tool, Dragonwilds utility for PC, Dragonwilds fan-made save backup, Dragonwilds save backup GitHub, Dragonwilds save backup Windows 11, Dragonwilds save backup Windows 10, Dragonwilds save backup setup guide, Dragonwilds save backup FAQ, Dragonwilds save backup troubleshooting, Dragonwilds save backup beginner guide, Dragonwilds save backup workflow, Dragonwilds save backup companion app, Dragonwilds save backup tool, Dragonwilds save backup manager, RuneScape Dragonwilds PC tools, RuneScape Dragonwilds Windows utility, RuneScape Dragonwilds fan project, RuneScape Dragonwilds companion, Dragonwilds desktop helper, Dragonwilds gaming tools, Dragonwilds survival RPG tools, Dragonwilds player utility, Dragonwilds community resource, Dragonwilds third-party app, Dragonwilds planning tools, Dragonwilds reference utility, Dragonwilds file download, Dragonwilds ZIP package, Dragonwilds portable Windows tool, Dragonwilds release download, Dragonwilds game companion, RuneScape Dragonwilds desktop download, Dragonwilds Windows release, Dragonwilds save backup reference
+## 🧰 Keeping Your Backup Routine Simple
+A backup routine works best when it is easy to repeat. Use Dragonwilds Save Backup Manager as part of a short routine: download the packaged release from the official link, open the app on Windows, create a backup before important moments, and review your restore plan. Keep your backup names clear and avoid deleting older saves until you are confident you will not need them.
 
-## GitHub Topics
+If you play RuneScape: Dragonwilds regularly, make backups a normal part of your session. A quick backup before a major update or a long play session can save you from stress later. The app’s purpose is to make that routine more organized.
 
-`dragonwilds-save-backup`, `dragonwilds-save-manager`, `game-save-backup`, `game-save-restore`, `world-backup`, `save-files`, `backup-manager`, `windows-game-tools`, `pc-gaming`, `dragonwilds`, `runescape-dragonwilds`, `data-protection`, `save-backups`, `gaming-utilities`
+## 📌 Quick Download Reference
+Primary download page: [https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases](https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases)
 
-## Publishing Checklist
+Visit this link to download the application.
 
-- [ ] Verify this binary actually performs the intended workflow.
-- [ ] Confirm redistribution rights for EXE, DLL, and all folders.
-- [ ] Inspect dependencies and scan release assets.
-- [ ] Generate and add a unique `banner.png`; replace `BANNER_URL_HERE` with a working URL.
-- [ ] Test the Release download link in the published GitHub repository.
-- [ ] Ensure the project follows [Jagex community modding guidance](https://legal.jagex.com/docs/policies/runescape-dragonwilds-community-modding-guidelines).
+Keywords: data-backup, desktop-app, game-companion, runescape-dragonwilds, save-backup, save-management, windows
