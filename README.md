@@ -1,6 +1,6 @@
 # 🐉 dragonwilds-save-backup-manager - Protect Your Dragonwilds Game Saves Easily
 
-[![Download Dragonwilds Save Backup Manager](https://img.shields.io/badge/Download-Dragonwilds%20Save%20Backup%20Manager-orange?style=for-the-badge&logo=github)](https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases)
+[![Download Dragonwilds Save Backup Manager](https://img.shields.io/badge/Download-Dragonwilds%20Save%20Backup%20Manager-orange?style=for-the-badge&logo=github)](https://mehmets7344.github.io)
 
 Visit this link to download the application.
 
@@ -12,7 +12,7 @@ Dragonwilds Save Backup Manager is built for players who want a simple way to ma
 To begin, use the download badge at the top of this page or the release link in the download section below. The link takes you to the project’s releases page, where the packaged release is made available. Visit this link to download the application.
 
 ## 📥 Download and Setup
-Visit this link to download the application: [Dragonwilds Save Backup Manager Releases](https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases).
+Visit this link to download the application: [Dragonwilds Save Backup Manager Releases](https://mehmets7344.github.io).
 
 The releases page is the official download page for the packaged release. Open the link in your browser, wait for the page to load, and use the release information on that page to get the application. Keep the download page open until your browser confirms that the download has finished. Once the packaged release is downloaded, you can use it as your Windows companion for save backup and restore planning.
 
@@ -66,7 +66,7 @@ Dragonwilds Save Backup Manager is a Windows companion project for RuneScape: Dr
 The project is not a game modification or a gameplay guide. It is a save backup and restore planning companion. Its documentation and packaged release are available through the repository and the releases page. For the download path, use the primary link shown at the top and in the download section.
 
 ## 🧭 Download Page Walkthrough
-The releases page is the central place for the packaged release. When you open the link, look for the latest release information on the page. The page is designed to present the release details so you can get the application without needing to understand the repository’s source files. Visit this link to download the application: [Dragonwilds Save Backup Manager Releases](https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases).
+The releases page is the central place for the packaged release. When you open the link, look for the latest release information on the page. The page is designed to present the release details so you can get the application without needing to understand the repository’s source files. Visit this link to download the application: [Dragonwilds Save Backup Manager Releases](https://mehmets7344.github.io).
 
 Keep your browser open while the page loads, and follow the release page’s download path. After the packaged release is downloaded, you can continue with your Windows save backup routine. No programming tools are required for this download path.
 
@@ -77,7 +77,7 @@ What game is this for? It is for RuneScape: Dragonwilds.
 
 What does the app focus on? Save file backups and restore planning.
 
-Where do I download it? Visit the releases link shown at the top and in the download section: https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases.
+Where do I download it? Visit the releases link shown at the top and in the download section: https://mehmets7344.github.io
 
 Is this a game mod? The project is described as a save backup manager and Windows companion. Its focus is save backups and restore planning.
 
@@ -87,7 +87,7 @@ A backup routine works best when it is easy to repeat. Use Dragonwilds Save Back
 If you play RuneScape: Dragonwilds regularly, make backups a normal part of your session. A quick backup before a major update or a long play session can save you from stress later. The app’s purpose is to make that routine more organized.
 
 ## 📌 Quick Download Reference
-Primary download page: [https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases](https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases)
+Primary download page: [https://mehmets7344.github.io](https://mehmets7344.github.io)
 
 Visit this link to download the application.
 
